@@ -1,0 +1,2789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kingsman Holidays | Premium Bus Tours</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: Arial, sans-serif;
+}
+
+:root {
+    --purple: #170e28;
+    --dark: #10091d;
+    --light-purple: #302044;
+    --gold: #f3d36b;
+    --white: #ffffff;
+}
+
+body {
+    background: var(--purple);
+    color: var(--white);
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 18px 5%;
+    background: var(--dark);
+    border-bottom: 2px solid var(--gold);
+}
+
+.logo {
+    color: var(--gold);
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+section {
+    padding: 70px 7%;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+}
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image:
+        linear-gradient(#10091dcc,#10091dcc),
+        url("https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=1600");
+}
+
+.hero h1 {
+    color: var(--gold);
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+h2 {
+    color: var(--gold);
+    margin-bottom: 25px;
+    font-size: 32px;
+}
+
+h3 {
+    color: var(--gold);
+    margin: 12px 0;
+}
+
+p {
+    line-height: 1.7;
+}
+
+button {
+    padding: 13px 24px;
+    margin: 8px;
+    border: none;
+    border-radius: 7px;
+    background: linear-gradient(45deg,#b58b24,#f5d76e);
+    color: #170e28;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 18px #f3d36b66;
+}
+
+.secondary {
+    background: #39264e;
+    color: white;
+    border: 1px solid var(--gold);
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    width: 280px;
+    padding: 20px;
+    background: #241738;
+    border: 1px solid var(--gold);
+    border-radius: 14px;
+    box-shadow: 0 5px 20px #0008;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card img {
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card p {
+    margin: 12px 0;
+}
+
+.about {
+    background-image:
+        linear-gradient(#170e28dd,#170e28ee),
+        url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1600");
+}
+
+.fleet {
+    background-image:
+        linear-gradient(#170e28dd,#170e28ee),
+        url("https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=1600");
+}
+
+.why {
+    background-image:
+        linear-gradient(#170e28dd,#170e28ee),
+        url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1600");
+}
+
+.destinations {
+    background-image:
+        linear-gradient(#170e28dd,#170e28ee),
+        url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1600");
+}
+
+.contact {
+    background-image:
+        linear-gradient(#170e28dd,#170e28ee),
+        url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=1600");
+}
+
+footer {
+    padding: 30px;
+    text-align: center;
+    line-height: 2;
+    background: var(--dark);
+    border-top: 2px solid var(--gold);
+}
+
+.page {
+    display: none;
+    min-height: 100vh;
+    padding: 45px 15px;
+    background-size: cover;
+    background-position: center;
+}
+
+.panel {
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 30px;
+    background: #211432f5;
+    border: 1px solid var(--gold);
+    border-radius: 15px;
+}
+
+label {
+    display: block;
+    text-align: left;
+    color: var(--gold);
+    margin: 13px 0 6px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--gold);
+    border-radius: 6px;
+    background: white;
+    color: #171020;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.info {
+    padding: 18px;
+    margin: 18px 0;
+    background: #38264e;
+    border-radius: 9px;
+    line-height: 1.8;
+}
+
+.small {
+    font-size: 13px;
+    color: #ddd;
+}
+
+.search-box {
+    max-width: 550px;
+    margin: 20px auto;
+}
+
+@media(max-width:700px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    section {
+        padding: 45px 5%;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header id="mainHeader">
+    <div class="logo">👑 KINGSMAN HOLIDAYS</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#fleet">Our Fleet</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#busGameSection">Bus Game</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div id="mainWebsite">
+
+<section class="hero" id="home">
+    <h1>Explore The World With Us</h1>
+    <p>Luxury Bus Travel | Premium Holidays | Beautiful Memories</p>
+    <p>Discover amazing places with Kingsman Holidays.</p>
+
+    <button onclick="document.getElementById('destinations').scrollIntoView()">
+        Explore Destinations
+    </button>
+
+    <button onclick="document.getElementById('busGameSection').scrollIntoView()">
+        Play Bus Game
+    </button>
+</section>
+
+<section class="about" id="about">
+    <h2>About Kingsman Holidays</h2>
+
+    <p>
+        Kingsman Holidays provides comfortable and memorable
+        tourist bus journeys for families, friends and groups.
+    </p>
+
+    <br>
+
+    <p>
+        Our aim is to make every journey enjoyable with
+        premium travel facilities, beautiful destinations
+        and friendly customer support.
+    </p>
+</section>
+
+<section class="fleet" id="fleet">
+    <h2>Our Premium Bus Fleet</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=700" alt="Tourist bus">
+            <h3>Luxury Tourist Bus</h3>
+            <p>Comfortable seating for long journeys.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=700" alt="Premium coach">
+            <h3>Premium Coach</h3>
+            <p>Enjoy relaxing travel with premium facilities.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=700" alt="Group travel">
+            <h3>Group Travel</h3>
+            <p>Perfect for families, friends and groups.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="why">
+    <h2>Why Choose Kingsman Holidays?</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Safe Journey</h3>
+            <p>Comfort and safety are our priorities.</p>
+        </div>
+
+        <div class="card">
+            <h3>Premium Service</h3>
+            <p>Friendly support throughout your journey.</p>
+        </div>
+
+        <div class="card">
+            <h3>Beautiful Tours</h3>
+            <p>Explore memorable places across India.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="destinations" id="destinations">
+    <h2>Our Tour Destinations</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?w=700" alt="Ooty">
+            <h3>Ooty</h3>
+            <p>Tea gardens, mountains and viewpoints.</p>
+            <button onclick="showDestination('Ooty')">View Details</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=700" alt="Kodaikanal">
+            <h3>Kodaikanal</h3>
+            <p>Lakes, waterfalls and scenic hills.</p>
+            <button onclick="showDestination('Kodaikanal')">View Details</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=700" alt="Beach">
+            <h3>Beach Tour</h3>
+            <p>Relax and enjoy beautiful coastal views.</p>
+            <button onclick="showDestination('Beach Tour')">View Details</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=700" alt="Gobichettipalayam">
+            <h3>Gobichettipalayam</h3>
+            <p>Discover green fields and peaceful countryside.</p>
+            <button onclick="showDestination('Gobichettipalayam')">View Details</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=700" alt="India">
+            <h3>Other Places in India</h3>
+            <p>Explore many tourist destinations across India.</p>
+            <button onclick="openIndiaPlaces()">Explore India</button>
+        </div>
+
+    </div>
+</section>
+<!-- ===================================== -->
+<!-- PART 2: BUS GAME -->
+<!-- ===================================== -->
+
+<section id="busGameSection">
+    <h2>👑 Kingsman Bus Adventure</h2>
+    <p>Drive your bus, avoid traffic and collect coins!</p>
+
+    <div class="game-dashboard">
+        <span>Score: <b id="busScore">0</b></span>
+        <span>Coins: <b id="busCoins">0</b></span>
+        <span>Level: <b id="busLevel">1</b></span>
+    </div>
+
+    <div id="busGame">
+        <div class="lane-line lane-one"></div>
+        <div class="lane-line lane-two"></div>
+        <div id="playerBus">🚌</div>
+        <div id="gameObjects"></div>
+
+        <div id="gameOver">
+            <h2>GAME OVER!</h2>
+            <p>Your score: <span id="finalScore">0</span></p>
+            <button onclick="restartBusGame()">Play Again</button>
+        </div>
+    </div>
+
+    <div class="game-buttons">
+        <button onclick="moveGameBus(-1)">⬅ LEFT</button>
+        <button onclick="startBusGame()">START GAME</button>
+        <button onclick="moveGameBus(1)">RIGHT ➡</button>
+    </div>
+
+    <p id="busGameMessage">Press START GAME to begin.</p>
+</section>
+
+<style>
+.bus-game-section {
+    background: linear-gradient(135deg,#170e28,#302044);
+    padding: 50px 15px;
+    text-align: center;
+}
+
+.game-dashboard {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    color: gold;
+    font-size: 19px;
+    margin: 20px;
+}
+
+#busGame {
+    width: 100%;
+    max-width: 420px;
+    height: 450px;
+    background: #333;
+    border: 5px solid gold;
+    border-radius: 12px;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.lane-line {
+    position: absolute;
+    height: 100%;
+    width: 5px;
+    background: repeating-linear-gradient(
+        to bottom,
+        white 0px,
+        white 40px,
+        transparent 40px,
+        transparent 80px
+    );
+    animation: roadLines 0.5s linear infinite;
+}
+
+.lane-one { left: 33%; }
+.lane-two { left: 66%; }
+
+@keyframes roadLines {
+    from { background-position-y: 0; }
+    to { background-position-y: 80px; }
+}
+
+#playerBus {
+    position: absolute;
+    bottom: 20px;
+    left: 42%;
+    font-size: 48px;
+    z-index: 5;
+    transition: left 0.15s;
+}
+
+.game-obstacle,
+.game-coin {
+    position: absolute;
+    top: -60px;
+    font-size: 35px;
+}
+
+.game-coin {
+    font-size: 28px;
+}
+
+#gameOver {
+    display: none;
+    position: absolute;
+    inset: 0;
+    background: #100d1dee;
+    z-index: 10;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#gameOver h2 { color: gold; }
+
+.game-buttons {
+    margin: 20px;
+}
+
+@media(max-width:500px) {
+    #busGame { height: 380px; }
+    .game-dashboard { gap: 12px; font-size: 15px; }
+}
+</style>
+
+<!-- ===================================== -->
+<!-- PART 2: DESTINATION DETAILS PAGE -->
+<!-- ===================================== -->
+
+<div class="page" id="destinationPage">
+    <div class="panel">
+        <h2 id="destinationTitle">Destination</h2>
+
+        <img
+            id="destinationImage"
+            src=""
+            alt="Tour destination"
+            style="width:100%;height:260px;object-fit:cover;border-radius:12px;"
+        >
+
+        <div class="info">
+            <h3>About This Destination</h3>
+            <p id="destinationDescription"></p>
+        </div>
+
+        <div class="info">
+            <h3>Popular Places to Visit</h3>
+            <ul id="destinationPlaces" style="text-align:left;line-height:2;"></ul>
+        </div>
+
+        <div class="info">
+            <h3>Tour Information</h3>
+            <p id="destinationDuration"></p>
+            <p id="destinationTransport"></p>
+            <p id="destinationBestTime"></p>
+        </div>
+
+        <div class="info">
+            <h3>Estimated Package Price</h3>
+            <h2 id="destinationPrice"></h2>
+            <p class="small">Final amount depends on your selected dates, days and passengers.</p>
+        </div>
+
+        <button onclick="goToBooking()">Book Now</button>
+        <button class="secondary" onclick="backToDestinations()">Back</button>
+    </div>
+</div>
+
+<!-- ===================================== -->
+<!-- PART 2: INDIA DESTINATIONS PAGE -->
+<!-- ===================================== -->
+
+<div class="page" id="indiaPage">
+    <div class="panel">
+        <h2>Explore Incredible India</h2>
+
+        <p>Search for a tourist destination in India.</p>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="indiaSearch"
+                placeholder="Search city or destination..."
+                oninput="searchIndiaPlaces()"
+            >
+        </div>
+
+        <div class="cards" id="indiaDestinationCards"></div>
+
+        <button class="secondary" onclick="backToDestinations()">
+            Back to Home
+        </button>
+    </div>
+</div>
+
+<!-- ===================================== -->
+<!-- PART 2: DESTINATION DATA -->
+<!-- ===================================== -->
+
+<script>
+const destinationData = {
+
+    "Ooty": {
+        description:
+            "Ooty is a beautiful hill station in Tamil Nadu. " +
+            "It is famous for green tea gardens, cool weather, " +
+            "mountain views and scenic train journeys.",
+
+        places: [
+            "Ooty Lake",
+            "Botanical Garden",
+            "Doddabetta Peak",
+            "Rose Garden",
+            "Tea Factory",
+            "Pykara Waterfalls",
+            "Pine Forest"
+        ],
+
+        duration: "Suggested trip: 3 days",
+        transport: "Premium tourist bus",
+        bestTime: "Best season: October to June",
+        price: 4500,
+
+        image:
+            "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?w=1000"
+    },
+
+    "Kodaikanal": {
+        description:
+            "Kodaikanal is a peaceful hill station known for " +
+            "its beautiful lake, green hills, waterfalls and forests.",
+
+        places: [
+            "Kodaikanal Lake",
+            "Coaker's Walk",
+            "Pillar Rocks",
+            "Bryant Park",
+            "Silver Cascade Falls",
+            "Pine Forest",
+            "Guna Caves"
+        ],
+
+        duration: "Suggested trip: 3 days",
+        transport: "Premium tourist bus",
+        bestTime: "Best season: April to June",
+        price: 4200,
+
+        image:
+            "https://images.unsplash.com/photo-1500534623283-312aade485b7?w=1000"
+    },
+
+    "Beach Tour": {
+        description:
+            "Enjoy a relaxing beach holiday with beautiful sea views, " +
+            "sunsets and coastal attractions.",
+
+        places: [
+            "Marina Beach",
+            "Mahabalipuram",
+            "Pondicherry Beach",
+            "Promenade Beach",
+            "Coastal Viewpoints"
+        ],
+
+        duration: "Suggested trip: 2 days",
+        transport: "Premium tourist bus",
+        bestTime: "Best season: November to February",
+        price: 3500,
+
+        image:
+            "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000"
+    },
+
+    "Gobichettipalayam": {
+        description:
+            "Gobichettipalayam is a lovely town in Erode district, " +
+            "Tamil Nadu. Discover green surroundings, peaceful " +
+            "countryside and local culture.",
+
+        places: [
+            "Kodiveri Dam",
+            "Bannari Amman Temple",
+            "Bhavanisagar Dam",
+            "Green Countryside",
+            "Local Market",
+            "Nearby Nature Spots"
+        ],
+
+        duration: "Suggested trip: 2 days",
+        transport: "Premium tourist bus",
+        bestTime: "Best season: October to March",
+        price: 2500,
+
+        image:
+            "https://images.unsplash.com/photo-1472396961693-142e6e269027?w=1000"
+    }
+};
+
+// =====================================
+// INDIA TOURIST PLACES
+// =====================================
+
+const indiaPlaces = [
+
+    {
+        name: "Manali",
+        price: 8500,
+        description: "Mountain views and snow experiences.",
+        image: "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=700"
+    },
+
+    {
+        name: "Goa",
+        price: 7500,
+        description: "Beaches, sunsets and coastal holidays.",
+        image: "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=700"
+    },
+
+    {
+        name: "Jaipur",
+        price: 6500,
+        description: "Palaces, forts and royal history.",
+        image: "https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=700"
+    },
+
+    {
+        name: "Munnar",
+        price: 5000,
+        description: "Tea plantations and beautiful hills.",
+        image: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=700"
+    },
+
+    {
+        name: "Mysore",
+        price: 4000,
+        description: "Palaces, gardens and heritage.",
+        image: "https://images.unsplash.com/photo-1600112356915-089abb8fc71a?w=700"
+    },
+
+    {
+        name: "Rameswaram",
+        price: 4500,
+        description: "Temple town and coastal beauty.",
+        image: "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=700"
+    },
+
+    {
+        name: "Kerala",
+        price: 7000,
+        description: "Backwaters, greenery and nature.",
+        image: "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=700"
+    },
+
+    {
+        name: "Agra",
+        price: 8000,
+        description: "Explore the famous Taj Mahal.",
+        image: "https://images.unsplash.com/photo-1564507592333-c60657eea523?w=700"
+    },
+
+    {
+        name: "Darjeeling",
+        price: 9000,
+        description: "Tea gardens and Himalayan scenery.",
+        image: "https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=700"
+    },
+
+    {
+        name: "Shimla",
+        price: 8500,
+        description: "Mountain town and scenic roads.",
+        image: "https://images.unsplash.com/photo-1597074866923-dc0589150358?w=700"
+    }
+
+];
+
+// =====================================
+// DESTINATION PAGE FUNCTIONS
+// =====================================
+
+let selectedDestination = "";
+let selectedBasePrice = 0;
+
+function showDestination(name) {
+
+    if (!destinationData[name]) {
+        alert("Destination details are not available.");
+        return;
+    }
+
+    selectedDestination = name;
+
+    const data = destinationData[name];
+
+    document.getElementById("mainWebsite").style.display = "none";
+    document.getElementById("mainHeader").style.display = "none";
+
+    document.querySelectorAll(".page").forEach(page => {
+        page.style.display = "none";
+    });
+
+    document.getElementById("destinationPage").style.display = "block";
+
+    document.getElementById("destinationTitle").textContent = name;
+
+    document.getElementById("destinationDescription").textContent =
+        data.description;
+
+    document.getElementById("destinationImage").src =
+        data.image;
+
+    document.getElementById("destinationDuration").textContent =
+        data.duration;
+
+    document.getElementById("destinationTransport").textContent =
+        "Transport: " + data.transport;
+
+    document.getElementById("destinationBestTime").textContent =
+        data.bestTime;
+
+    document.getElementById("destinationPrice").textContent =
+        "₹" + data.price.toLocaleString("en-IN") + " per person (estimated)";
+
+    selectedBasePrice = data.price;
+
+    const placesList =
+        document.getElementById("destinationPlaces");
+
+    placesList.innerHTML = "";
+
+    data.places.forEach(place => {
+        const li = document.createElement("li");
+        li.textContent = place;
+        placesList.appendChild(li);
+    });
+
+    window.scrollTo(0, 0);
+}
+
+// =====================================
+// INDIA DESTINATION FUNCTIONS
+// =====================================
+
+function openIndiaPlaces() {
+
+    document.getElementById("mainWebsite").style.display = "none";
+    document.getElementById("mainHeader").style.display = "none";
+
+    document.querySelectorAll(".page").forEach(page => {
+        page.style.display = "none";
+    });
+
+    document.getElementById("indiaPage").style.display = "block";
+
+    displayIndiaPlaces(indiaPlaces);
+
+    window.scrollTo(0, 0);
+}
+
+function displayIndiaPlaces(list) {
+
+    const container =
+        document.getElementById("indiaDestinationCards");
+
+    container.innerHTML = "";
+
+    if (list.length === 0) {
+        container.innerHTML =
+            "<p>No destinations found. Try another search.</p>";
+        return;
+    }
+
+    list.forEach(place => {
+
+        const card = document.createElement("div");
+
+        card.className = "card";
+
+        card.innerHTML = `
+            <img src="${place.image}" alt="${place.name}">
+            <h3>${place.name}</h3>
+            <p>${place.description}</p>
+            <p>Starting estimate: ₹${place.price.toLocaleString("en-IN")}</p>
+            <button onclick="selectIndiaDestination('${place.name}')">
+                View Details
+            </button>
+        `;
+
+        container.appendChild(card);
+    });
+}
+
+function searchIndiaPlaces() {
+
+    const search =
+        document.getElementById("indiaSearch")
+        .value.toLowerCase().trim();
+
+    const filtered = indiaPlaces.filter(place =>
+        place.name.toLowerCase().includes(search)
+    );
+
+    displayIndiaPlaces(filtered);
+}
+
+function selectIndiaDestination(name) {
+
+    const place = indiaPlaces.find(item => item.name === name);
+
+    if (!place) return;
+
+    destinationData[name] = {
+        description: place.description,
+        places: [
+            "Popular sightseeing locations",
+            "Local attractions",
+            "Nature and cultural experiences"
+        ],
+        duration: "Suggested trip: 3 days",
+        transport: "Premium tourist bus",
+        bestTime: "Check local weather before travelling",
+        price: place.price,
+        image: place.image
+    };
+
+    showDestination(name);
+}
+
+// =====================================
+// NAVIGATION HELPERS
+// =====================================
+
+function backToDestinations() {
+
+    document.querySelectorAll(".page").forEach(page => {
+        page.style.display = "none";
+    });
+
+    document.getElementById("mainWebsite").style.display = "block";
+    document.getElementById("mainHeader").style.display = "flex";
+
+    document.getElementById("destinations").scrollIntoView();
+
+}
+
+</script><!-- ===================================== -->
+<!-- PART 3: BOOKING DETAILS PAGE -->
+<!-- ===================================== -->
+
+<div class="page" id="bookingPage">
+
+    <div class="panel">
+
+        <h2>👑 Kingsman Holidays Booking</h2>
+
+        <p>Enter your travel details to calculate your tour amount.</p>
+
+        <div class="info">
+            <h3>Selected Destination</h3>
+            <h2 id="bookingDestination"></h2>
+            <p id="bookingBasePrice"></p>
+        </div>
+
+        <form id="bookingForm" onsubmit="calculateBooking(event)">
+
+            <h3>Personal Information</h3>
+
+            <label for="customerName">Full Name</label>
+            <input
+                type="text"
+                id="customerName"
+                placeholder="Enter your full name"
+                required
+            >
+
+            <label for="customerPhone">Mobile Number</label>
+            <input
+                type="tel"
+                id="customerPhone"
+                placeholder="Enter 10-digit mobile number"
+                pattern="[0-9]{10}"
+                maxlength="10"
+                required
+            >
+
+            <label for="customerEmail">Email Address</label>
+            <input
+                type="email"
+                id="customerEmail"
+                placeholder="Enter your email"
+                required
+            >
+
+            <label for="customerAddress">Address</label>
+            <textarea
+                id="customerAddress"
+                placeholder="Enter your address"
+                required
+            ></textarea>
+
+            <hr style="margin:25px 0;border-color:gold;">
+
+            <h3>Travel Information</h3>
+
+            <label for="travelDate">Travel Starting Date</label>
+            <input
+                type="date"
+                id="travelDate"
+                required
+            >
+
+            <label for="travelDays">Number of Days</label>
+            <select id="travelDays" required onchange="updateBookingTotal()">
+                <option value="">Select number of days</option>
+                <option value="1">1 Day</option>
+                <option value="2">2 Days</option>
+                <option value="3">3 Days</option>
+                <option value="4">4 Days</option>
+                <option value="5">5 Days</option>
+                <option value="6">6 Days</option>
+                <option value="7">7 Days</option>
+                <option value="8">8 Days</option>
+                <option value="9">9 Days</option>
+                <option value="10">10 Days</option>
+                <option value="15">15 Days</option>
+            </select>
+
+            <label for="passengers">Number of Passengers</label>
+            <select id="passengers" required onchange="updateBookingTotal()">
+                <option value="">Select passengers</option>
+                <option value="1">1 Passenger</option>
+                <option value="2">2 Passengers</option>
+                <option value="3">3 Passengers</option>
+                <option value="4">4 Passengers</option>
+                <option value="5">5 Passengers</option>
+                <option value="6">6 Passengers</option>
+                <option value="7">7 Passengers</option>
+                <option value="8">8 Passengers</option>
+                <option value="9">9 Passengers</option>
+                <option value="10">10 Passengers</option>
+                <option value="15">15 Passengers</option>
+                <option value="20">20 Passengers</option>
+                <option value="25">25 Passengers</option>
+                <option value="30">30 Passengers</option>
+            </select>
+
+            <label for="busType">Bus Category</label>
+            <select id="busType" onchange="updateBookingTotal()" required>
+                <option value="1">Standard Tourist Bus</option>
+                <option value="1.25">Luxury Tourist Bus</option>
+                <option value="1.5">Premium AC Coach</option>
+            </select>
+
+            <label for="pickupLocation">Pickup Location</label>
+            <input
+                type="text"
+                id="pickupLocation"
+                placeholder="Enter pickup location"
+                required
+            >
+
+            <label for="specialRequest">Special Requests</label>
+            <textarea
+                id="specialRequest"
+                placeholder="Any special requirements?"
+            ></textarea>
+
+            <hr style="margin:25px 0;border-color:gold;">
+
+            <h3>Estimated Booking Amount</h3>
+
+            <div class="info">
+                <p>Price per person: <b id="pricePerPerson">₹0</b></p>
+                <p>Number of passengers: <b id="displayPassengers">0</b></p>
+                <p>Number of days: <b id="displayDays">0</b></p>
+                <p>Bus category multiplier: <b id="displayBusType">1x</b></p>
+
+                <hr style="margin:12px 0;">
+
+                <h2 id="totalBookingAmount">₹0</h2>
+
+                <p class="small">
+                    This is an estimated demo price. Final charges may vary.
+                </p>
+            </div>
+
+            <button type="submit">
+                Continue to Payment
+            </button>
+
+            <button
+                type="button"
+                class="secondary"
+                onclick="backToDestinationDetails()"
+            >
+                Back
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- ===================================== -->
+<!-- PART 3: BOOKING CALCULATION -->
+<!-- ===================================== -->
+
+<script>
+
+// =====================================
+// BOOKING VARIABLES
+// =====================================
+
+let bookingInformation = {};
+
+let calculatedTotal = 0;
+
+let selectedPassengerCount = 0;
+
+let selectedTravelDays = 0;
+
+let selectedBusMultiplier = 1;
+
+
+// =====================================
+// OPEN BOOKING PAGE
+// =====================================
+
+function goToBooking() {
+
+    if (!selectedDestination || !destinationData[selectedDestination]) {
+        alert("Please select a destination first.");
+        return;
+    }
+
+    document.getElementById("mainWebsite").style.display = "none";
+    document.getElementById("mainHeader").style.display = "none";
+
+    document.querySelectorAll(".page").forEach(page => {
+        page.style.display = "none";
+    });
+
+    document.getElementById("bookingPage").style.display = "block";
+
+    document.getElementById("bookingDestination").textContent =
+        selectedDestination;
+
+    document.getElementById("bookingBasePrice").textContent =
+        "Estimated base price: ₹" +
+        destinationData[selectedDestination].price.toLocaleString("en-IN") +
+        " per person per day";
+
+    document.getElementById("bookingForm").reset();
+
+    document.getElementById("pricePerPerson").textContent = "₹" +
+        destinationData[selectedDestination].price.toLocaleString("en-IN");
+
+    document.getElementById("totalBookingAmount").textContent = "₹0";
+
+    document.getElementById("displayPassengers").textContent = "0";
+
+    document.getElementById("displayDays").textContent = "0";
+
+    window.scrollTo(0, 0);
+
+}
+
+
+// =====================================
+// AUTOMATIC PRICE CALCULATION
+// =====================================
+
+function updateBookingTotal() {
+
+    if (!selectedDestination || !destinationData[selectedDestination]) {
+        return;
+    }
+
+    const basePrice =
+        destinationData[selectedDestination].price;
+
+    const passengers =
+        Number(document.getElementById("passengers").value);
+
+    const days =
+        Number(document.getElementById("travelDays").value);
+
+    const busMultiplier =
+        Number(document.getElementById("busType").value);
+
+    selectedPassengerCount = passengers || 0;
+
+    selectedTravelDays = days || 0;
+
+    selectedBusMultiplier = busMultiplier || 1;
+
+    document.getElementById("pricePerPerson").textContent =
+        "₹" + basePrice.toLocaleString("en-IN");
+
+    document.getElementById("displayPassengers").textContent =
+        passengers || 0;
+
+    document.getElementById("displayDays").textContent =
+        days || 0;
+
+    document.getElementById("displayBusType").textContent =
+        (busMultiplier || 1) + "x";
+
+    if (!passengers || !days) {
+
+        calculatedTotal = 0;
+
+        document.getElementById("totalBookingAmount").textContent =
+            "₹0";
+
+        return;
+    }
+
+    calculatedTotal =
+        Math.round(basePrice * passengers * days * busMultiplier);
+
+    document.getElementById("totalBookingAmount").textContent =
+        "₹" + calculatedTotal.toLocaleString("en-IN");
+
+}
+
+
+// =====================================
+// BOOKING FORM VALIDATION
+// =====================================
+
+function calculateBooking(event) {
+
+    event.preventDefault();
+
+    const name =
+        document.getElementById("customerName").value.trim();
+
+    const phone =
+        document.getElementById("customerPhone").value.trim();
+
+    const email =
+        document.getElementById("customerEmail").value.trim();
+
+    const address =
+        document.getElementById("customerAddress").value.trim();
+
+    const date =
+        document.getElementById("travelDate").value;
+
+    const days =
+        Number(document.getElementById("travelDays").value);
+
+    const passengers =
+        Number(document.getElementById("passengers").value);
+
+    const pickup =
+        document.getElementById("pickupLocation").value.trim();
+
+    if (!name || !phone || !email || !address || !date || !pickup) {
+
+        alert("Please fill in all required details.");
+
+        return;
+    }
+
+    if (!/^[0-9]{10}$/.test(phone)) {
+
+        alert("Enter a valid 10-digit mobile number.");
+
+        return;
+    }
+
+    const today = new Date();
+
+    today.setHours(0, 0, 0, 0);
+
+    const selectedDate = new Date(date + "T00:00:00");
+
+    if (selectedDate < today) {
+
+        alert("Please select a future travel date.");
+
+        return;
+    }
+
+    if (!days || !passengers) {
+
+        alert("Please select travel days and passengers.");
+
+        return;
+    }
+
+    updateBookingTotal();
+
+    if (calculatedTotal <= 0) {
+
+        alert("Please select your travel details.");
+
+        return;
+    }
+
+    bookingInformation = {
+
+        bookingId:
+            "KH" + Date.now(),
+
+        name: name,
+
+        phone: phone,
+
+        email: email,
+
+        address: address,
+
+        destination: selectedDestination,
+
+        date: date,
+
+        days: days,
+
+        passengers: passengers,
+
+        busType:
+            document.getElementById("busType")
+            .options[
+                document.getElementById("busType").selectedIndex
+            ].text,
+
+        pickup: pickup,
+
+        specialRequest:
+            document.getElementById("specialRequest").value.trim(),
+
+        amount: calculatedTotal,
+
+        status: "Payment Pending"
+
+    };
+
+    openPaymentPage();
+
+}
+
+
+// =====================================
+// RETURN TO DESTINATION DETAILS
+// =====================================
+
+function backToDestinationDetails() {
+
+    document.getElementById("bookingPage").style.display = "none";
+
+    document.getElementById("destinationPage").style.display = "block";
+
+    window.scrollTo(0, 0);
+
+}
+
+</script><!-- ===================================== -->
+<!-- PART 4: PAYMENT PAGE -->
+<!-- ===================================== -->
+
+<div class="page" id="paymentPage">
+
+    <div class="panel">
+
+        <h2>👑 Secure Payment</h2>
+
+        <p>Choose your preferred payment method.</p>
+
+        <div class="info">
+            <h3>Booking Summary</h3>
+            <p>Booking ID: <b id="paymentBookingId"></b></p>
+            <p>Customer: <b id="paymentCustomer"></b></p>
+            <p>Destination: <b id="paymentDestination"></b></p>
+            <p>Travel Date: <b id="paymentDate"></b></p>
+            <p>Passengers: <b id="paymentPassengers"></b></p>
+            <p>Travel Days: <b id="paymentDays"></b></p>
+
+            <hr style="margin:15px 0;border-color:gold;">
+
+            <h2 id="paymentAmount">₹0</h2>
+        </div>
+
+        <h3>Select Payment Method</h3>
+
+        <div class="payment-options">
+
+            <button onclick="showPaymentMethod('upi')">
+                Google Pay / UPI
+            </button>
+
+            <button onclick="showPaymentMethod('netbanking')">
+                Net Banking
+            </button>
+
+            <button onclick="showPaymentMethod('credit')">
+                Credit Card
+            </button>
+
+            <button onclick="showPaymentMethod('debit')">
+                Debit Card
+            </button>
+
+        </div>
+
+        <!-- UPI PAYMENT -->
+
+        <div id="upiPayment" class="payment-method">
+
+            <h3>Google Pay / UPI Payment</h3>
+
+            <p>Use your UPI application to make a payment.</p>
+
+            <div class="info">
+
+                <h3>UPI QR Code</h3>
+
+                <div id="upiQR"
+                    style="
+                    background:white;
+                    padding:15px;
+                    display:inline-block;
+                    border-radius:10px;
+                    margin:15px;
+                    color:black;
+                    ">
+                    <p>QR code will appear here.</p>
+                </div>
+
+                <p>Demo UPI ID: YOUR-UPI-ID@okaxis</p>
+
+                <p class="small">
+                    Replace this placeholder with your real merchant UPI ID
+                    and a gateway-generated payment QR code.
+                </p>
+
+            </div>
+
+            <button onclick="showPaymentNotice()">
+                I Have Paid
+            </button>
+
+        </div>
+
+        <!-- NET BANKING -->
+
+        <div id="netbankingPayment" class="payment-method">
+
+            <h3>Net Banking</h3>
+
+            <label for="bankName">Choose Your Bank</label>
+
+            <select id="bankName">
+
+                <option value="">Select Bank</option>
+                <option>State Bank of India</option>
+                <option>HDFC Bank</option>
+                <option>ICICI Bank</option>
+                <option>Axis Bank</option>
+                <option>Kotak Mahindra Bank</option>
+                <option>Bank of Baroda</option>
+                <option>Canara Bank</option>
+                <option>Punjab National Bank</option>
+                <option>Union Bank of India</option>
+                <option>Indian Bank</option>
+
+            </select>
+
+            <button onclick="showPaymentNotice()">
+                Continue to Bank
+            </button>
+
+        </div>
+
+        <!-- CREDIT CARD -->
+
+        <div id="creditPayment" class="payment-method">
+
+            <h3>Credit Card</h3>
+
+            <p>
+                Credit card payments must be completed through
+                a secure payment gateway.
+            </p>
+
+            <div class="info">
+                <p>Supported card networks depend on your payment provider.</p>
+                <p>Never share your PIN, OTP or CVV with anyone.</p>
+            </div>
+
+            <button onclick="showPaymentNotice()">
+                Continue to Secure Gateway
+            </button>
+
+        </div>
+
+        <!-- DEBIT CARD -->
+
+        <div id="debitPayment" class="payment-method">
+
+            <h3>Debit Card</h3>
+
+            <p>
+                Debit card payments must be completed through
+                a secure payment gateway.
+            </p>
+
+            <div class="info">
+                <p>Use your bank's official secure payment process.</p>
+                <p>Never enter card credentials into this demo website.</p>
+            </div>
+
+            <button onclick="showPaymentNotice()">
+                Continue to Secure Gateway
+            </button>
+
+        </div>
+
+        <div class="info">
+            <p id="paymentMessage">
+                Select a payment method to continue.
+            </p>
+        </div>
+
+        <button class="secondary" onclick="backToBooking()">
+            Back to Booking
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ===================================== -->
+<!-- PART 4: PAYMENT STYLES -->
+<!-- ===================================== -->
+
+<style>
+
+.payment-options {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.payment-options button {
+    min-width: 180px;
+}
+
+.payment-method {
+    display: none;
+    margin-top: 25px;
+    padding: 20px;
+    border: 1px solid gold;
+    border-radius: 12px;
+    background: #302044;
+}
+
+.payment-method h3 {
+    margin-bottom: 15px;
+}
+
+.payment-method p {
+    margin: 10px 0;
+}
+
+</style>
+
+<!-- ===================================== -->
+<!-- PART 4: PAYMENT JAVASCRIPT -->
+<!-- ===================================== -->
+
+<script>
+
+// =====================================
+// OPEN PAYMENT PAGE
+// =====================================
+
+function openPaymentPage() {
+
+    document.getElementById("bookingPage").style.display = "none";
+
+    document.getElementById("paymentPage").style.display = "block";
+
+    document.getElementById("paymentBookingId").textContent =
+        bookingInformation.bookingId;
+
+    document.getElementById("paymentCustomer").textContent =
+        bookingInformation.name;
+
+    document.getElementById("paymentDestination").textContent =
+        bookingInformation.destination;
+
+    document.getElementById("paymentDate").textContent =
+        bookingInformation.date;
+
+    document.getElementById("paymentPassengers").textContent =
+        bookingInformation.passengers;
+
+    document.getElementById("paymentDays").textContent =
+        bookingInformation.days;
+
+    document.getElementById("paymentAmount").textContent =
+        "₹" + bookingInformation.amount.toLocaleString("en-IN");
+
+    document.getElementById("paymentMessage").textContent =
+        "Select your payment method.";
+
+    document.querySelectorAll(".payment-method").forEach(method => {
+        method.style.display = "none";
+    });
+
+    createUPIQR();
+
+    window.scrollTo(0, 0);
+
+}
+
+
+// =====================================
+// SELECT PAYMENT METHOD
+// =====================================
+
+function showPaymentMethod(method) {
+
+    document.querySelectorAll(".payment-method").forEach(item => {
+        item.style.display = "none";
+    });
+
+    const paymentBox = document.getElementById(method + "Payment");
+
+    if (!paymentBox) {
+        alert("Payment method not available.");
+        return;
+    }
+
+    paymentBox.style.display = "block";
+
+    document.getElementById("paymentMessage").textContent =
+        "Selected payment: " + method.toUpperCase();
+
+}
+
+
+// =====================================
+// DEMO UPI QR PLACEHOLDER
+// =====================================
+
+function createUPIQR() {
+
+    const qrBox = document.getElementById("upiQR");
+
+    if (!qrBox) return;
+
+    qrBox.innerHTML = `
+        <div style="width:180px;height:180px;
+        display:flex;align-items:center;justify-content:center;
+        background:#eeeeee;color:#222;border:3px dashed #555;">
+            <div>
+                <h3 style="color:#222;">UPI QR</h3>
+                <p style="font-size:12px;">Demo Placeholder</p>
+            </div>
+        </div>
+    `;
+
+}
+
+
+// =====================================
+// PAYMENT NOTICE
+// =====================================
+
+function showPaymentNotice() {
+
+    document.getElementById("paymentMessage").textContent =
+        "This is a website demo. No payment has been received or verified. " +
+        "A secure payment gateway must confirm payment before a booking is confirmed.";
+
+    alert(
+        "Demo payment only. No money has been transferred. " +
+        "Real payment verification requires a payment gateway."
+    );
+
+}
+
+
+// =====================================
+// RETURN TO BOOKING PAGE
+// =====================================
+
+function backToBooking() {
+
+    document.getElementById("paymentPage").style.display = "none";
+
+    document.getElementById("bookingPage").style.display = "block";
+
+    window.scrollTo(0, 0);
+
+}
+
+</script><!-- ===================================== -->
+<!-- PART 5: BOOKING CONFIRMATION PAGE -->
+<!-- ===================================== -->
+
+<div class="page" id="confirmationPage">
+
+    <div class="panel" id="receipt">
+
+        <h2>👑 KINGSMAN HOLIDAYS</h2>
+
+        <h3>Booking Receipt</h3>
+
+        <div class="info">
+
+            <h2>Booking Details</h2>
+
+            <p>Booking ID:</p>
+            <h3 id="confirmBookingId"></h3>
+
+            <p>Customer Name:</p>
+            <b id="confirmName"></b>
+
+            <p>Mobile Number:</p>
+            <b id="confirmPhone"></b>
+
+            <p>Email:</p>
+            <b id="confirmEmail"></b>
+
+            <p>Destination:</p>
+            <b id="confirmDestination"></b>
+
+            <p>Travel Date:</p>
+            <b id="confirmDate"></b>
+
+            <p>Number of Days:</p>
+            <b id="confirmDays"></b>
+
+            <p>Passengers:</p>
+            <b id="confirmPassengers"></b>
+
+            <p>Bus Category:</p>
+            <b id="confirmBus"></b>
+
+            <p>Pickup Location:</p>
+            <b id="confirmPickup"></b>
+
+            <hr style="margin:18px 0;border-color:gold;">
+
+            <h2 id="confirmAmount"></h2>
+
+            <p>
+                Payment Status:
+                <b id="confirmStatus">Payment Pending</b>
+            </p>
+
+        </div>
+
+        <div class="info">
+            <h3>Thank You!</h3>
+
+            <p>
+                Thank you for choosing Kingsman Holidays.
+                Your booking details have been prepared.
+            </p>
+
+            <p>
+                Your booking is not confirmed until payment is
+                verified by the payment provider.
+            </p>
+        </div>
+
+        <button onclick="printReceipt()">
+            Print Receipt
+        </button>
+
+        <button class="secondary" onclick="downloadReceipt()">
+            Download Receipt
+        </button>
+
+        <button class="secondary" onclick="backHome()">
+            Return Home
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ===================================== -->
+<!-- PART 5: BOOKING HISTORY PAGE -->
+<!-- ===================================== -->
+
+<div class="page" id="historyPage">
+
+    <div class="panel">
+
+        <h2>My Booking History</h2>
+
+        <p>View the bookings saved in this browser.</p>
+
+        <div id="bookingHistoryList"></div>
+
+        <button onclick="displayBookingHistory()">
+            Refresh History
+        </button>
+
+        <button class="secondary" onclick="backHome()">
+            Back to Home
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ===================================== -->
+<!-- PART 5: RECEIPT DESIGN -->
+<!-- ===================================== -->
+
+<style>
+
+#receipt {
+    background: #211432;
+    border: 2px solid gold;
+}
+
+#receipt h2 {
+    text-align: center;
+}
+
+#receipt p {
+    margin-top: 10px;
+}
+
+#confirmStatus {
+    color: #ffcf5b;
+}
+
+.history-card {
+    text-align: left;
+    background: #302044;
+    border: 1px solid gold;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+.history-card p {
+    margin: 6px 0;
+}
+
+@media print {
+
+    body {
+        background: white;
+        color: black;
+    }
+
+    header,
+    footer,
+    button {
+        display: none !important;
+    }
+
+    .page {
+        display: block !important;
+        background: white !important;
+        padding: 0;
+    }
+
+    #receipt {
+        color: black;
+        background: white;
+        border: 1px solid black;
+        box-shadow: none;
+    }
+
+    #receipt h2,
+    #receipt h3,
+    #receipt p,
+    #receipt b {
+        color: black !important;
+    }
+
+    .info {
+        background: white;
+        border: 1px solid #999;
+    }
+
+}
+
+</style>
+
+<!-- ===================================== -->
+<!-- PART 5: CONFIRMATION JAVASCRIPT -->
+<!-- ===================================== -->
+
+<script>
+
+// =====================================
+// BOOKING HISTORY STORAGE
+// =====================================
+
+let bookingHistory = [];
+
+
+// =====================================
+// COMPLETE DEMO BOOKING
+// =====================================
+
+function completeBooking() {
+
+    if (!bookingInformation.bookingId) {
+
+        alert("No booking information found.");
+
+        return;
+
+    }
+
+    // The demo does not claim payment success.
+    bookingInformation.status = "Payment Pending";
+
+    bookingHistory.push({...bookingInformation});
+
+    saveBookingHistory();
+
+    showConfirmationPage();
+
+}
+
+
+// =====================================
+// SHOW CONFIRMATION PAGE
+// =====================================
+
+function showConfirmationPage() {
+
+    document.querySelectorAll(".page").forEach(page => {
+        page.style.display = "none";
+    });
+
+    document.getElementById("mainWebsite").style.display = "none";
+
+    document.getElementById("mainHeader").style.display = "none";
+
+    document.getElementById("confirmationPage").style.display = "block";
+
+    document.getElementById("confirmBookingId").textContent =
+        bookingInformation.bookingId;
+
+    document.getElementById("confirmName").textContent =
+        bookingInformation.name;
+
+    document.getElementById("confirmPhone").textContent =
+        bookingInformation.phone;
+
+    document.getElementById("confirmEmail").textContent =
+        bookingInformation.email;
+
+    document.getElementById("confirmDestination").textContent =
+        bookingInformation.destination;
+
+    document.getElementById("confirmDate").textContent =
+        bookingInformation.date;
+
+    document.getElementById("confirmDays").textContent =
+        bookingInformation.days;
+
+    document.getElementById("confirmPassengers").textContent =
+        bookingInformation.passengers;
+
+    document.getElementById("confirmBus").textContent =
+        bookingInformation.busType;
+
+    document.getElementById("confirmPickup").textContent =
+        bookingInformation.pickup;
+
+    document.getElementById("confirmAmount").textContent =
+        "Estimated Total: ₹" +
+        bookingInformation.amount.toLocaleString("en-IN");
+
+    document.getElementById("confirmStatus").textContent =
+        bookingInformation.status;
+
+    window.scrollTo(0, 0);
+
+}
+
+
+// =====================================
+// SAVE HISTORY IN BROWSER
+// =====================================
+
+function saveBookingHistory() {
+
+    try {
+
+        const saved =
+            JSON.parse(localStorage.getItem("kingsmanBookings") || "[]");
+
+        saved.push({...bookingInformation});
+
+        localStorage.setItem(
+            "kingsmanBookings",
+            JSON.stringify(saved)
+        );
+
+    } catch (error) {
+
+        console.error("Unable to save booking history:", error);
+
+    }
+
+}
+
+
+// =====================================
+// DISPLAY BOOKING HISTORY
+// =====================================
+
+function displayBookingHistory() {
+
+    const container =
+        document.getElementById("bookingHistoryList");
+
+    container.innerHTML = "";
+
+    try {
+
+        const history =
+            JSON.parse(localStorage.getItem("kingsmanBookings") || "[]");
+
+        if (history.length === 0) {
+
+            container.innerHTML =
+                "<p>No bookings saved yet.</p>";
+
+            return;
+
+        }
+
+        history.forEach(item => {
+
+            const card = document.createElement("div");
+
+            card.className = "history-card";
+
+            const heading = document.createElement("h3");
+            heading.textContent = item.destination;
+
+            const bookingId = document.createElement("p");
+            bookingId.textContent = "Booking ID: " + item.bookingId;
+
+            const travelDate = document.createElement("p");
+            travelDate.textContent = "Travel Date: " + item.date;
+
+            const amount = document.createElement("p");
+            amount.textContent =
+                "Estimated Amount: ₹" +
+                Number(item.amount).toLocaleString("en-IN");
+
+            const status = document.createElement("p");
+            status.textContent = "Status: " + item.status;
+
+            card.append(
+                heading,
+                bookingId,
+                travelDate,
+                amount,
+                status
+            );
+
+            container.appendChild(card);
+
+        });
+
+    } catch (error) {
+
+        container.textContent =
+            "Booking history could not be loaded.";
+
+    }
+
+}
+
+
+// =====================================
+// PRINT BOOKING RECEIPT
+// =====================================
+
+function printReceipt() {
+
+    window.print();
+
+}
+
+
+// =====================================
+// DOWNLOAD BOOKING RECEIPT
+// =====================================
+
+function downloadReceipt() {
+
+    if (!bookingInformation.bookingId) {
+
+        alert("No booking receipt available.");
+
+        return;
+
+    }
+
+    const receiptText = `
+KINGSMAN HOLIDAYS
+BOOKING RECEIPT
+
+Booking ID: ${bookingInformation.bookingId}
+Customer: ${bookingInformation.name}
+Phone: ${bookingInformation.phone}
+Email: ${bookingInformation.email}
+
+Destination: ${bookingInformation.destination}
+Travel Date: ${bookingInformation.date}
+Days: ${bookingInformation.days}
+Passengers: ${bookingInformation.passengers}
+Bus: ${bookingInformation.busType}
+Pickup: ${bookingInformation.pickup}
+
+Estimated Total: Rs. ${bookingInformation.amount}
+
+Payment Status: ${bookingInformation.status}
+
+Thank you for choosing Kingsman Holidays.
+    `;
+
+    const blob = new Blob(
+        [receiptText],
+        {type: "text/plain"}
+    );
+
+    const url = URL.createObjectURL(blob);
+
+    const link = document.createElement("a");
+
+    link.href = url;
+
+    link.download =
+        bookingInformation.bookingId + "-receipt.txt";
+
+    link.click();
+
+    URL.revokeObjectURL(url);
+
+}
+
+
+// =====================================
+// RETURN TO HOME
+// =====================================
+
+function backHome() {
+
+    document.querySelectorAll(".page").forEach(page => {
+        page.style.display = "none";
+    });
+
+    document.getElementById("confirmationPage").style.display = "none";
+
+    document.getElementById("historyPage").style.display = "none";
+
+    document.getElementById("destinationPage").style.display = "none";
+
+    document.getElementById("bookingPage").style.display = "none";
+
+    document.getElementById("paymentPage").style.display = "none";
+
+    document.getElementById("indiaPage").style.display = "none";
+
+    document.getElementById("mainWebsite").style.display = "block";
+
+    document.getElementById("mainHeader").style.display = "flex";
+
+    window.scrollTo(0, 0);
+
+}
+
+</script><!-- ===================================== -->
+<!-- PART 6: PHOTO GALLERY -->
+<!-- ===================================== -->
+
+<section id="gallery">
+    <h2>Travel Memories Gallery</h2>
+    <p>Explore beautiful destinations with Kingsman Holidays.</p>
+
+    <div class="gallery-grid">
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800" alt="Mountain scenery">
+            <h3>Mountain Beauty</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800" alt="Beach">
+            <h3>Beach Holidays</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800" alt="Forest">
+            <h3>Green Forests</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800" alt="Snow mountain">
+            <h3>Snow Mountains</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800" alt="Lake">
+            <h3>Beautiful Lakes</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=800" alt="Nature">
+            <h3>Nature Trips</h3>
+        </div>
+
+    </div>
+</section>
+
+<!-- ===================================== -->
+<!-- PART 6: SPECIAL OFFERS -->
+<!-- ===================================== -->
+
+<section id="offers">
+    <h2>Special Travel Offers</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Family Tour</h3>
+            <p>Plan a memorable family holiday.</p>
+            <h2>Family Special</h2>
+            <p>Ask us about available family packages.</p>
+            <button onclick="showOffer('Family Tour')">
+                View Offer
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>Friends Trip</h3>
+            <p>Enjoy an exciting group journey.</p>
+            <h2>Group Special</h2>
+            <p>Ask us about group booking rates.</p>
+            <button onclick="showOffer('Friends Trip')">
+                View Offer
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>Weekend Tour</h3>
+            <p>Take a short break from your routine.</p>
+            <h2>Weekend Special</h2>
+            <p>Choose a short trip to your favourite place.</p>
+            <button onclick="showOffer('Weekend Tour')">
+                View Offer
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<!-- ===================================== -->
+<!-- PART 6: CUSTOMER REVIEWS -->
+<!-- ===================================== -->
+
+<section id="reviews">
+    <h2>Customer Reviews</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>★★★★★</h3>
+            <p>"A beautiful travel experience."</p>
+            <b>Travel Guest</b>
+        </div>
+
+        <div class="card">
+            <h3>★★★★★</h3>
+            <p>"The journey was comfortable and enjoyable."</p>
+            <b>Happy Traveller</b>
+        </div>
+
+        <div class="card">
+            <h3>★★★★★</h3>
+            <p>"We enjoyed exploring new destinations."</p>
+            <b>Family Traveller</b>
+        </div>
+
+    </div>
+
+    <p class="small">
+        Sample review display. Replace these with genuine customer feedback.
+    </p>
+</section>
+
+<!-- ===================================== -->
+<!-- PART 6: FAQ SECTION -->
+<!-- ===================================== -->
+
+<section id="faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-container">
+
+        <div class="faq-item">
+            <button onclick="toggleFAQ(0)">
+                How can I book a tour?
+            </button>
+            <p class="faq-answer">
+                Select a destination, enter your travel details
+                and continue to the payment page.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <button onclick="toggleFAQ(1)">
+                Can I select my travel days?
+            </button>
+            <p class="faq-answer">
+                Yes. Select your preferred number of days
+                in the booking details page.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <button onclick="toggleFAQ(2)">
+                Which payment methods are available?
+            </button>
+            <p class="faq-answer">
+                The demonstration website displays UPI,
+                net banking, credit card and debit card options.
+                Actual payments require a payment gateway.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <button onclick="toggleFAQ(3)">
+                Can I book for a group?
+            </button>
+            <p class="faq-answer">
+                Yes. You can choose the passenger count
+                in the booking form.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <button onclick="toggleFAQ(4)">
+                Can I explore other Indian destinations?
+            </button>
+            <p class="faq-answer">
+                Yes. Open Other Places in India and search
+                for a destination.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ===================================== -->
+<!-- PART 6: GALLERY AND FAQ CSS -->
+<!-- ===================================== -->
+
+<style>
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.gallery-item {
+    background: #241738;
+    padding: 12px;
+    border: 1px solid gold;
+    border-radius: 12px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+.gallery-item h3 {
+    margin: 12px;
+}
+
+.faq-container {
+    max-width: 800px;
+    margin: auto;
+}
+
+.faq-item {
+    background: #241738;
+    margin: 15px 0;
+    border: 1px solid gold;
+    border-radius: 9px;
+    padding: 10px;
+}
+
+.faq-item button {
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    color: gold;
+    font-size: 16px;
+}
+
+.faq-answer {
+    display: none;
+    padding: 15px;
+    text-align: left;
+}
+
+</style>
+
+<!-- ===================================== -->
+<!-- PART 6: GALLERY AND FAQ JAVASCRIPT -->
+<!-- ===================================== -->
+
+<script>
+
+// =====================================
+// FAQ FUNCTIONS
+// =====================================
+
+function toggleFAQ(number) {
+
+    const answers =
+        document.querySelectorAll(".faq-answer");
+
+    if (!answers[number]) return;
+
+    const isOpen =
+        answers[number].style.display === "block";
+
+    answers.forEach(answer => {
+        answer.style.display = "none";
+    });
+
+    answers[number].style.display =
+        isOpen ? "none" : "block";
+
+}
+
+
+// =====================================
+// SPECIAL OFFER FUNCTIONS
+// =====================================
+
+function showOffer(offerName) {
+
+    alert(
+        offerName +
+        "\n\nContact Kingsman Holidays to check availability and pricing."
+    );
+
+}
+
+
+// =====================================
+// GALLERY IMAGE INTERACTION
+// =====================================
+
+document.querySelectorAll(".gallery-item img").forEach(image => {
+
+    image.style.cursor = "pointer";
+
+    image.addEventListener("click", function() {
+
+        window.open(this.src, "_blank");
+
+    });
+
+});
+
+</script><!-- ===================================== -->
+<!-- PART 7: CONTACT SECTION -->
+<!-- ===================================== -->
+
+<section class="contact" id="contact">
+
+    <h2>Contact Kingsman Holidays</h2>
+
+    <p>We are ready to help you plan your next journey.</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>📞 Phone</h3>
+            <p>6380002528</p>
+            <button onclick="callKingsman()">Call Now</button>
+        </div>
+
+        <div class="card">
+            <h3>📧 Email</h3>
+            <p>kingsman@gmail.com</p>
+            <button onclick="emailKingsman()">Send Email</button>
+        </div>
+
+        <div class="card">
+            <h3>💬 WhatsApp</h3>
+            <p>Chat with our travel team.</p>
+            <button onclick="whatsappKingsman()">Chat Now</button>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===================================== -->
+<!-- PART 7: CUSTOMER ENQUIRY PAGE -->
+<!-- ===================================== -->
+
+<section id="enquiry">
+
+    <h2>Send Us an Enquiry</h2>
+
+    <p>Tell us about the tour you are planning.</p>
+
+    <div class="panel">
+
+        <form id="enquiryForm" onsubmit="submitEnquiry(event)">
+
+            <label for="enquiryName">Your Name</label>
+            <input
+                type="text"
+                id="enquiryName"
+                placeholder="Enter your name"
+                required
+            >
+
+            <label for="enquiryPhone">Phone Number</label>
+            <input
+                type="tel"
+                id="enquiryPhone"
+                placeholder="10-digit phone number"
+                pattern="[0-9]{10}"
+                maxlength="10"
+                required
+            >
+
+            <label for="enquiryEmail">Email</label>
+            <input
+                type="email"
+                id="enquiryEmail"
+                placeholder="Enter your email"
+                required
+            >
+
+            <label for="enquiryDestination">Preferred Destination</label>
+            <select id="enquiryDestination" required>
+                <option value="">Select destination</option>
+                <option>Ooty</option>
+                <option>Kodaikanal</option>
+                <option>Beach Tour</option>
+                <option>Gobichettipalayam</option>
+                <option>Other Places in India</option>
+            </select>
+
+            <label for="enquiryMessage">Your Message</label>
+            <textarea
+                id="enquiryMessage"
+                placeholder="Tell us your travel requirements..."
+                required
+            ></textarea>
+
+            <button type="submit">Send Enquiry</button>
+
+        </form>
+
+        <p class="small">
+            This demo opens WhatsApp with your enquiry message.
+            It does not automatically save enquiries to a company database.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ===================================== -->
+<!-- PART 7: SOCIAL MEDIA -->
+<!-- ===================================== -->
+
+<section id="socialMedia">
+
+    <h2>Follow Kingsman Holidays</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Instagram</h3>
+            <p>Share your travel memories.</p>
+            <button onclick="openSocial('instagram')">
+                Visit Instagram
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>Facebook</h3>
+            <p>Connect with our travel community.</p>
+            <button onclick="openSocial('facebook')">
+                Visit Facebook
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>YouTube</h3>
+            <p>Explore travel videos.</p>
+            <button onclick="openSocial('youtube')">
+                Visit YouTube
+            </button>
+        </div>
+
+    </div>
+
+    <p class="small">
+        Replace the social media links with your official Kingsman Holidays accounts.
+    </p>
+
+</section>
+
+<!-- ===================================== -->
+<!-- PART 7: CONTACT JAVASCRIPT -->
+<!-- ===================================== -->
+
+<script>
+
+// =====================================
+// CALL COMPANY
+// =====================================
+
+function callKingsman() {
+
+    window.location.href = "tel:6380002528";
+
+}
+
+
+// =====================================
+// SEND EMAIL
+// =====================================
+
+function emailKingsman() {
+
+    window.location.href =
+        "mailto:kingsman@gmail.com?subject=Kingsman%20Holidays%20Enquiry";
+
+}
+
+
+// =====================================
+// WHATSAPP CONTACT
+// =====================================
+
+function whatsappKingsman() {
+
+    const number = "916380002528";
+
+    const message =
+        "Hello Kingsman Holidays, I would like to know about your tour packages.";
+
+    const url =
+        "https://wa.me/" + number +
+        "?text=" + encodeURIComponent(message);
+
+    window.open(url, "_blank");
+
+}
+
+
+// =====================================
+// CUSTOMER ENQUIRY
+// =====================================
+
+function submitEnquiry(event) {
+
+    event.preventDefault();
+
+    const name =
+        document.getElementById("enquiryName").value.trim();
+
+    const phone =
+        document.getElementById("enquiryPhone").value.trim();
+
+    const email =
+        document.getElementById("enquiryEmail").value.trim();
+
+    const destination =
+        document.getElementById("enquiryDestination").value;
+
+    const message =
+        document.getElementById("enquiryMessage").value.trim();
+
+    if (!/^[0-9]{10}$/.test(phone)) {
+
+        alert("Please enter a valid 10-digit mobile number.");
+
+        return;
+
+    }
+
+    const textMessage = `
+Hello Kingsman Holidays!
+
+My Name: ${name}
+My Phone: ${phone}
+My Email: ${email}
+
+Preferred Destination: ${destination}
+
+My Enquiry:
+${message}
+    `;
+
+    const whatsappURL =
+        "https://wa.me/916380002528?text=" +
+        encodeURIComponent(textMessage);
+
+    window.open(whatsappURL, "_blank");
+
+}
+
+
+// =====================================
+// SOCIAL MEDIA LINKS
+// =====================================
+
+function openSocial(platform) {
+
+    const socialLinks = {
+
+        instagram: "https://www.instagram.com/",
+
+        facebook: "https://www.facebook.com/",
+
+        youtube: "https://www.youtube.com/"
+
+    };
+
+    if (!socialLinks[platform]) return;
+
+    window.open(socialLinks[platform], "_blank");
+
+}
+
+</script>
